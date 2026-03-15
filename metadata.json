@@ -1,0 +1,5 @@
+{
+  "name": "TaskMatch P2P",
+  "description": "A task earning platform with peer-to-peer deposit and withdrawal matching.",
+  "requestFramePermissions": []
+}
